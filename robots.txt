@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lidolove201046.github.io/jeddah-home-reads/sitemap.xml
